@@ -16,7 +16,7 @@ reference : Reference BANG? Identifier call*
 	      | Reference BANG? LCURLY Identifier call* (PIPE literal)? RCURLY
 		  ;
 
-call : indexcall | methodcall | functioncall;
+call : indexcall | functioncall | methodcall;
 
 indexcall: LBRAK expr RBRAK;
 
